@@ -1,0 +1,37 @@
+Compute permits Spring 2026 validation record
+Date (UTC): 2026-12-14T14:33:42.868765+00:00
+Python: 3.13.18
+Platform: Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39
+Dependency numpy: 2.5.3
+Dependency pandas: 3.0.5
+Dependency scipy: 1.18.1
+Dependency matplotlib: 3.11.2
+Dependency pytest: 9.1.1
+Dependency nbclient: 0.11.0
+Dependency nbformat: 5.11.1
+baseline reproduction: PASS (exit 0; baseline_console.txt)
+automated tests: PASS (exit 0; pytest_console.txt)
+22 passed in 0.56s
+notebook execution: PASS (exit 0; notebooks_console.txt)
+PASS 04_enforcement_corrected.ipynb (7 code cells)
+PASS 05_banking_common_rule.ipynb (8 code cells)
+Output files checked: 18 CSV and PNG files
+SHA-256 checksums for reproducibility:
+  outputs/figures/B_F1_effective_compute_optimal.png d397aa0d0c77693547f9f09ac15341c3a7dafdc1d698142d1abd4f68b725fdf9
+  outputs/figures/B_F2_banked_permits_optimal.png 5320b1d0be83dfd7c3b142beef899e87c84d7d13b32d3c91ec87997508966ba8
+  outputs/figures/B_F3_decay_grid_optimal.png 522d098b1c7f05df4b1a8f77cc77ce6ce1f11eff39805457d48f31165b5e2f1a
+  outputs/figures/B_F4_cap_grid_optimal.png e1e98b8207c08aeb764b46966cecf2656d96b721c3de3e70ff1f1708988a2e30
+  outputs/figures/F5_equilibrium_price.png 786e3af4cb60ea4ce7bfbc66dea9d25efb3e7614e47a0d98fc7b5e93137e8cb6
+  outputs/figures/F6_evasion.png 1f1bf61b2fe8f3cb0590182c43352d7217df156170ace1686c5acf028e6660fe
+  outputs/figures/F7_compute_vs_holdings.png 2153cf28f7822fbd018d1d63e3c61b0213a3d977feb0bfec458893665ac61735
+  outputs/tables/B1_baseline_optimal.csv ac7af6ed5a01ad9a14b599f034f240cf68088616d47d660fb554aedeb63e8ab0
+  outputs/tables/B1b_optimal_paths.csv 5959c65c428eb2955b47e61cb46f7da36612629ff5c04e8211872111c0b7931f
+  outputs/tables/B2_decay_grid_optimal.csv 06a26be6a99c2b990f35bf88e0b9894837463f35b60aac20afbbf689dcbcb263
+  outputs/tables/B3_cap_grid_optimal.csv 269db4f91443d0bd51cb16eeff26b7c628c1b0f403ba7e84da0bc44347c9fb9c
+  outputs/tables/B4_terminal_salvage_sensitivity.csv 950baed36d17bf15e71f6f90d06aa3fd4244fa3c2e70741ee377c503b7ff123d
+  outputs/tables/B4b_horizon_test_optimal.csv 68dc3c609c5b094d38ee1979590b65e5b83ad06137f2c0fbb99333cb12dabc60
+  outputs/tables/B5_theta_discount_robustness.csv fb60bf7410a62f9e44977eba7f16432c53b1796c825013ca50ce3d57ff2763ec
+  outputs/tables/E1_cap_grid_corrected.csv ed06b1a0dbf7869192927d8bcfade0ce5a57bbf49458f05a4a1f119a8002f44f
+  outputs/tables/E2_fine_grid_corrected.csv 94cacda1471df2842eb4237d91c9f1124aa1b36ee4e5711913f46e3e7f09e997
+  outputs/tables/E3_monitoring_grid_corrected.csv d065991d50f3e66b24061b8936f29ed6ad7211490bba2428a8fa953f8b7d4050
+  outputs/tables/E5_exact_compliance_thresholds.csv 66fb3d58a5f843899d9ebeaf7b91cf606aebe7ceccb595f664fa8fd15dce0fbf

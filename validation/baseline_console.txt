@@ -1,0 +1,12 @@
+E1_cap_grid_corrected: 8 rows
+E2_fine_grid_corrected: 18 rows
+E3_monitoring_grid_corrected: 18 rows
+E5_exact_compliance_thresholds: 3 rows
+B1_baseline_optimal: 4 rows
+B1b_optimal_paths: 16 rows
+B2_decay_grid_optimal: 4 rows
+B3_cap_grid_optimal: 6 rows
+B4_terminal_salvage_sensitivity: 16 rows
+B4b_horizon_test_optimal: 12 rows
+B5_theta_discount_robustness: 24 rows
+Done.

@@ -1,0 +1,5 @@
+scenario,peak_period_compute,concentration_ratio
+no_banking,190.0,0.3392857142857143
+unlimited_banking,257.8571346898429,0.4349397500740395
+banking_with_decay,190.00000000000006,0.3392857142857144
+banking_cap,247.0,0.4191817187413498
